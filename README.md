@@ -18,5 +18,9 @@ Files-
 - Create and activate virtual environment
 - Update and Upgrade for any new packages
 - Create/Copy app.py on EC2
+<img width="536" height="208" alt="Flask web server hello world AWS" src="https://github.com/user-attachments/assets/3ed49471-30a0-4816-a987-7e403f9a3f1e" />
+<img width="536" height="208" alt="Python Flask hello world from EC2 instance" src="https://github.com/user-attachments/assets/c5b3f416-a3e4-4f60-b9ac-526318304215" />
+
+
 
 
